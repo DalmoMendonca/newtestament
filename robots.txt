@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nt.dalmo.ai/sitemap.xml

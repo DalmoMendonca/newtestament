@@ -1,0 +1,34 @@
+# NT·27 — New Testament Atlas
+
+Independent interactive reference for comparing 27 canonical New Testament documents. Date ranges are scholarly working estimates; scores are heuristic comparative readings.
+
+- [Atlas](https://nt.dalmo.ai/)
+- [Composition timeline](https://nt.dalmo.ai/composition/)
+- [Book reference index](https://nt.dalmo.ai/books/)
+- [Matthew](https://nt.dalmo.ai/books/matthew/): 80–95 CE; A deeply Jewish Gospel that intensifies Torah rather than simply discarding it, while ending with a universal mission. It also contains unusually explicit church language and strong judgment imagery.
+- [Mark](https://nt.dalmo.ai/books/mark/): 65–75 CE; The earliest canonical Gospel in the standard critical chronology: urgent, narratively compressed, apocalyptic, and less institutionally developed than Matthew or Luke.
+- [Luke](https://nt.dalmo.ai/books/luke/): 80–95 CE; Luke strongly emphasizes reversal, poverty, the marginalized, and the inclusion of outsiders. Its eschatology remains active but is narrated within a broader salvation-historical horizon.
+- [John](https://nt.dalmo.ai/books/john/): 90–105 CE; John pushes Christology and theological integration to the foreground: Logos, preexistence, mutual indwelling, signs, and realized eternal life.
+- [Acts](https://nt.dalmo.ai/books/acts/): 80–95 CE; Acts narrates the movement from Jerusalem toward Rome, portraying Christianity as socially disruptive yet repeatedly non-seditious before Roman authorities.
+- [Romans](https://nt.dalmo.ai/books/romans/): 55–58 CE; Paul’s most sustained theological argument, wrestling with Torah, Gentile inclusion, Israel, Adam, justification, participation in Christ, and the shape of communal life.
+- [1 Corinthians](https://nt.dalmo.ai/books/1-corinthians/): 53–55 CE; Highly situational but theologically rich: faction, status, bodies, sex, food, worship, gifts, resurrection, and Paul’s own contested authority all collide.
+- [2 Corinthians](https://nt.dalmo.ai/books/2-corinthians/): 55–57 CE; The most autobiographically exposed Pauline letter, centered on weakness, suffering, reconciliation, generosity, apostolic legitimacy, and power made strange by the cross.
+- [Galatians](https://nt.dalmo.ai/books/galatians/): 48–55 CE; Paul’s sharpest canonical argument against requiring Gentile Christ-followers to adopt circumcision and Torah as ethnic boundary markers.
+- [Philippians](https://nt.dalmo.ai/books/philippians/): 54–62 CE; A prison letter combining affection, self-narration, participation in Christ’s self-emptying, and a politically resonant confession of Jesus as Lord.
+- [Colossians](https://nt.dalmo.ai/books/colossians/): 60–85 CE; Cosmic Christology and realized participation in Christ sit beside a more ordered household ethic. Authorship and date remain debated.
+- [Ephesians](https://nt.dalmo.ai/books/ephesians/): 70–95 CE; Ephesians presents a highly integrated cosmic ecclesiology: one new humanity, the church as Christ’s body, spiritual conflict, and formal household codes.
+- [1 Thessalonians](https://nt.dalmo.ai/books/1-thessalonians/): 49–51 CE; Probably the earliest surviving Pauline letter, dominated by communal encouragement and an intensely near eschatological horizon.
+- [2 Thessalonians](https://nt.dalmo.ai/books/2-thessalonians/): 60–95 CE; Its eschatology is paradoxically vivid but also delays the end by inserting prerequisite events. Authorship is disputed.
+- [1 Timothy](https://nt.dalmo.ai/books/1-timothy/): 90–110 CE; The Pastorals strongly foreground offices, respectability, household order, sound teaching, and boundary maintenance within a maturing institutional church.
+- [2 Timothy](https://nt.dalmo.ai/books/2-timothy/): 90–110 CE; More personal and valedictory than 1 Timothy, but still deeply concerned with succession, trustworthy teaching, endurance, and institutional continuity.
+- [Titus](https://nt.dalmo.ai/books/titus/): 90–110 CE; A compact program of appointing elders, policing teaching, and rendering Christian households socially respectable.
+- [Philemon](https://nt.dalmo.ai/books/philemon/): 54–62 CE; A personal letter in which Paul negotiates hierarchy, kinship, debt, and slavery through the social logic of life “in Christ.”
+- [Hebrews](https://nt.dalmo.ai/books/hebrews/): 60–90 CE; A sophisticated homily that rereads Israel’s scriptures through priesthood, covenant, sacrifice, heavenly sanctuary, pilgrimage, and the exalted Son.
+- [James](https://nt.dalmo.ai/books/james/): 70–100 CE; Wisdom-rich, Torah-positive, and relentlessly focused on enacted righteousness, speech, partiality, exploitation, and the danger of wealth.
+- [1 Peter](https://nt.dalmo.ai/books/1-peter/): 70–95 CE; A theology of exilic identity and suffering that mixes resistance at the level of allegiance with substantial accommodation to household and civic order.
+- [2 Peter](https://nt.dalmo.ai/books/2-peter/): 100–125 CE; Usually dated latest among canonical writings in critical scholarship; it defends apostolic memory, combats false teachers, and explains the apparent delay of the parousia.
+- [1 John](https://nt.dalmo.ai/books/1-john/): 90–110 CE; A tightly woven Johannine meditation on incarnation, love, truth, sin, testing spirits, communal rupture, and eternal life already possessed.
+- [2 John](https://nt.dalmo.ai/books/2-john/): 90–110 CE; A short boundary-maintenance letter: love and truth are inseparable from refusing teachers who deny Christ’s coming in the flesh.
+- [3 John](https://nt.dalmo.ai/books/3-john/): 90–110 CE; A glimpse into local authority conflict, hospitality, itinerant teachers, and competing models of ecclesial leadership.
+- [Jude](https://nt.dalmo.ai/books/jude/): 70–100 CE; A compressed apocalyptic polemic drawing on Jewish scriptural and extra-canonical traditions to frame false teachers as part of a cosmic rebellion.
+- [Revelation](https://nt.dalmo.ai/books/revelation/): 90–96 CE; The canon’s most explicit anti-imperial apocalypse: Rome becomes Babylon, worship is political, economic seduction is judged, and the Lamb conquers through faithful witness.
